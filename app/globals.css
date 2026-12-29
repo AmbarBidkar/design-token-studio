@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root { color-scheme: light dark; }
+
+@theme {
+  --font-sans: "Figtree Variable", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+  /* The studio itself stays neutral, so the theme being edited is the only color. */
+  --color-desk: light-dark(#e9e9e7, #1a1a19);
+  --color-sheet: light-dark(#fbfbfa, #242422);
+  --color-rule: light-dark(#cfcfca, #41413d);
+  --color-ink: light-dark(#1c1c1a, #efefec);
+  --color-dim: light-dark(#5b5b56, #aeaea7);
+  --color-pass: light-dark(#17663f, #74d3a0);
+  --color-warn: light-dark(#875000, #edb65f);
+  --color-fail: light-dark(#ac2718, #ff9486);
+}
+
+body { background: var(--color-desk); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; }
+button, select, input[type="color"], input[type="range"] { cursor: pointer; }
+
+input[type="color"] { appearance: none; padding: 0; border: 0; background: none; }
+input[type="color"]::-webkit-color-swatch-wrapper { padding: 0; }
+input[type="color"]::-webkit-color-swatch { border: 1px solid var(--color-rule); border-radius: 6px; }
+input[type="color"]::-moz-color-swatch { border: 1px solid var(--color-rule); border-radius: 6px; }
+input[type="range"] { accent-color: var(--color-ink); }
